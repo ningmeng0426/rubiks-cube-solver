@@ -1,0 +1,6 @@
+The cubie move tables in main.ts (the six basic face turns) are the standard
+cubejs tables: cubejs 1.3.2, MIT License, Copyright (c) 2013-2017 Petri
+Lehtinen <petri@digip.org>, Copyright (c) 2018 Ludovic Fernandez. The
+two-phase algorithm is Herbert Kociemba's. The solver code around them
+(coordinate tables, pruning tables, the length-ordered three-orientation
+search) was written for this entry.
